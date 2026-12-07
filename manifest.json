@@ -1,0 +1,21 @@
+{
+  "name": "Fätzy",
+  "short_name": "Fätzy",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a3833",
+  "theme_color": "#1a3833",
+  "icons": [
+    {
+      "src": "Fatzy_v2.apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "Fatzy_v2.icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
